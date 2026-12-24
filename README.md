@@ -64,13 +64,13 @@ CloudDashboard/
 ## Quick Run
 
 ### Option 1: Live Demo
-Visit [your-vercel-app.vercel.app](https://your-vercel-app.vercel.app) to try the dashboard instantly.
+Visit [cloud-dashboard.vercel.app](https://cloud-dashboard.vercel.app) to try the dashboard instantly.
 
 ### Option 2: Local Development
 
 1. **Clone & install**
    ```bash
-   git clone https://github.com/yourusername/CloudDashboard.git
+   git clone https://github.com/freyzo/CloudDashboard.git
    cd CloudDashboard
    npm install
    ```
@@ -137,4 +137,4 @@ Planned features and improvements:
 - [ ] **Bulk Import**: Import multiple companies from CSV or JSON
 - [ ] **Real-time Updates**: WebSocket support for live market share updates
 
-See the [open issues](https://github.com/yourusername/CloudDashboard/issues) for a full list of proposed features and known issues.
+See the [open issues](https://github.com/freyzo/CloudDashboard/issues) for a full list of proposed features and known issues.
